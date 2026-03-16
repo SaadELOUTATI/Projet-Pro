@@ -1,0 +1,4 @@
+Modèle,ROC-AUC,Avg Precision,F1 Fraude,Vrais positifs,Faux positifs,Faux négatifs
+Isolation Forest,0.9529,0.147,0.2703,30,94,68
+LOF,0.5025,0.0028,0.0,0,110,98
+One-Class SVM,0.945,0.3251,0.0706,85,2225,13
